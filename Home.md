@@ -1,4 +1,10 @@
 Welcome to the Group_Fifty_Fun wiki!
+Members:
+Christian Hill
+Matthew Donovan
+Joshua Brown
+Muntadher ALZayer
+
 
 connect to mysql server using this command
 
